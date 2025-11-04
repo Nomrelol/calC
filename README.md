@@ -8,7 +8,16 @@ A comprehensive, lightweight, and zero-dependency Python toolkit for a wide vari
 
 It features a clean, reliable, menu-driven interface that is impossible to crash with invalid input.
 
------
+---
+
+## Core Constraints
+
+- **Line Budget**: Max 650 lines  
+- **No-Import Rookie**: Only built-in functions — no libraries  
+- **Domain**: Basic tools only — calculators, converters, generators  
+- **No External Dependencies**
+
+--- 
 
 ## 🚀 Core Features
 
