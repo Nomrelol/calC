@@ -1,4 +1,6 @@
-# calC (Omni-Converter) 
+# calC (Omni-Converter)
+
+> 🏆 **$100 prize — Best Constraint Mastery** at a hackathon. Built under hard constraints: max 650 lines, zero imports, built-in Python only.
 
 A comprehensive, lightweight, and zero-dependency Python toolkit for a wide variety of data conversions. This application is built using *only* built-in Python functions, requiring no external libraries or installations.
 
