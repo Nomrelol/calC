@@ -1,8 +1,4 @@
-Here is a `README.md` file focused solely on the project, its features, and how to use it.
-
------
-
-# Omni-Converter 
+# calC (Omni-Converter) 
 
 A comprehensive, lightweight, and zero-dependency Python toolkit for a wide variety of data conversions. This application is built using *only* built-in Python functions, requiring no external libraries or installations.
 
